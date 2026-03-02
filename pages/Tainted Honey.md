@@ -1,0 +1,18 @@
+- Some [[The Kings Honey]] has been tainted, causing those who consume it to have visions of dead loved ones that tell them the future.
+-
+- DC 20 perception: notice the honey is a shade redder than it normally is.
+	- DC 18 if compared side-by-side with an untained sample of the same dilution.
+-
+- Consuming tainted honey has the same effects as [[The Kings Honey]], with the following additional mechanic:
+	- Roll a d4, subtracting 1 for each dose of tainted honey previously consumed in the last 24 hours. On a 1 or less:
+		- A vision appears only to the consumer of someone dead from their past, who speaks a prophecy of the near future to them (ideally <1hr away). This vision lasts for approximately 1 minute.
+		- The creature must make a DC8 Wisdom saving throw. On a failed save they are frightened of the vision for 1 minute; they may re-make this save at the start of each of their turns to end the condition early.
+			- If the creature has an Intelligence score of 5 or lower, or cannot speak a language, instead make a DC18 Wisdom saving throw.
+-
+- Thematic details of the vision:
+	- The vision is of a dead person from the creature's past
+- Suggested mechanics:
+	- For each new batch discovered, roll a d4:
+		- 1: the honey is tainted
+		- 2-4: the honey is normal
+	- Record the results of the batch, re-use the same result for that batch in the future.

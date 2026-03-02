@@ -1,0 +1,1 @@
+- Characters that were "born and raised" in the [[Kingdom of 1000 Acres]] , and thus more likely to know things innate to living there.

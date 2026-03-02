@@ -1,0 +1,11 @@
+- The [[Kingdom of 1000 Acres]]'s primary (and most lucrative) export, this honey is produced by [[The Bees]]; abnormally large, but otherwise resembling normal honey bees. In its harvested form it's think, opaque, and bright yellow; however it's usually consumed in a significantly diluted form, about 20:1. In it's diluted form a glass of it has the following effects:
+	- Heal 1d4 + 1 health
+	  For 1hr:
+		- Other creatures have advantage on persuasion checks against you.
+		- You have +2 on all charisma checks and saving throws (besides deception, and intimidation)
+		- You have proficiency in, and advantage on, charisma saving throws
+		- You have disadvantage on deception checks
+		- You have -2 INT.
+	- For each use take the healing, and the other effects refresh (they do not stack).
+- See also:
+	- [[Tainted Honey]]
